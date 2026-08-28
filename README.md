@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Joe 👋
 
-<!--
-**CrppyPnts/CrppyPnts** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A Second Year Computer Programming & Analysis student at Fanshawe College.
 
-Here are some ideas to get you started:
+I'm interested in software development and currently building
+projects with Java.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### ZeroSpoil
+A Java desktop application for tracking grocery products,
+expiration dates, and recipe suggestions.
+
+### Personal Expense Tracker
+A Java application for managing and tracking personal expenses
+using file-based data storage.
+
+## Currently Learning
+- Python
+- Data structures & algorithms
+- Software development best practices
+
+## Technologies
+Java | C++ | SQL | HTML | CSS | JavaScript | Git | GitHub
