@@ -17,7 +17,9 @@ using file-based data storage.
 
 ## Currently Learning
 - Python
-- Data structures & algorithms
+- Data Structures & Algorithms
+- Networking
+- Object Oriented Analysis & Modelling
 - Software development best practices
 
 ## Technologies
